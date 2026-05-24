@@ -15,6 +15,7 @@
 <p align="center">
   <a href="https://vashkelis.com">Website</a> ·
   <a href="https://emilab.org">EMI Lab</a> ·
+  <a href="https://scholar.google.com/citations?user=s2pRaGAAAAAJ&amp;hl=en">Google Scholar</a> ·
   <a href="https://www.linkedin.com/in/vashkelis">LinkedIn</a>
 </p>
 
@@ -56,6 +57,24 @@ Experiments around UAV perception, hybrid image/live-stream vision, and object d
 An experiment in lossy text compression with LLM-based reconstruction.
 
 **Why it matters:** explores how meaning can be preserved even when exact wording is compressed away.
+
+---
+
+## Research papers
+
+| Year | Paper | Focus |
+|---|---|---|
+| 2026 | [Hybrid Visual Telemetry for Bandwidth-Constrained Robotic Vision](https://arxiv.org/abs/2605.01826) | Robotic vision, video compression, ROI telemetry |
+| 2026 | [Mobile Traffic Camera Calibration from Road Geometry for UAV-Based Traffic Surveillance](https://arxiv.org/abs/2605.11900) | UAV traffic analytics, BEV calibration |
+| 2026 | [Compress the Context, Keep the Commitments](https://arxiv.org/abs/2605.17304) | Verifiable LLM context compression |
+| 2026 | [RISC-V Functional Safety for Autonomous Automotive Systems](https://arxiv.org/abs/2604.17391) | Embedded AI, safety certification |
+| 2026 | [HI-MoE: Hierarchical Instance-Conditioned Mixture-of-Experts for Object Detection](https://arxiv.org/abs/2604.04908) | Object detection, mixture-of-experts |
+| 2010 | Practical Implementation of Super-Resolution Approach for SD-to-HD Video Up-Conversion | Video super-resolution |
+| 2010 | Efficient Super-Resolution Up-Conversion Algorithm for HDTV | HDTV up-conversion |
+| 2009 | An Effective Algorithm of Bit Output Management for Real-Time Coders | Real-time video coding |
+| 2008 | Efficient Rate Control Algorithm for Real-Time Video Encoders | Video encoder rate control |
+
+Full publication list: [Google Scholar](https://scholar.google.com/citations?user=s2pRaGAAAAAJ&hl=en).
 
 ---
 
